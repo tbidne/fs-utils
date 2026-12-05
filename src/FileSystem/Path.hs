@@ -1,12 +1,19 @@
+{-# LANGUAGE CPP #-}
 {-# LANGUAGE ViewPatterns #-}
 {-# OPTIONS_GHC -Wno-redundant-constraints #-}
+
+{- ORMOLU_DISABLE -}
 
 -- | Provides utilities for working with 'Path'.
 --
 -- @since 0.1
 module FileSystem.Path
   ( -- * Pattern Synonym
+#if MIN_VERSION_GLASGOW_HASKELL(9, 14, 1, 0)
+    data MkPath,
+#else
     pattern MkPath,
+#endif
 
     -- * QuasiQuoters
 
@@ -46,6 +53,8 @@ module FileSystem.Path
     File,
   )
 where
+
+{- ORMOLU_ENABLE -}
 
 import Control.Monad.Catch (MonadThrow)
 import Data.Bifunctor (Bifunctor (second))

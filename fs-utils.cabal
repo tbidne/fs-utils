@@ -4,14 +4,15 @@ version:         0.1
 license:         MIT
 license-file:    LICENSE
 tested-with:
-  GHC ==9.2.8
-   || ==9.4.8
-   || ==9.6.6
+  GHC ==9.2
+   || ==9.4
+   || ==9.6
    || ==9.8.3
-   || ==9.10.1
-   || ==9.12.1
+   || ==9.10
+   || ==9.12
+   || ==9.14
 
-copyright:       2024-2025 Thomas Bidne
+copyright:       2024-2027 Thomas Bidne
 author:          Thomas Bidne
 maintainer:      tbidne@protonmail.com
 homepage:        https://github.com/tbidne/fs-utils/
@@ -31,6 +32,7 @@ common common-lang
   default-extensions:
     DeriveAnyClass
     DerivingStrategies
+    ExplicitNamespaces
     LambdaCase
     OverloadedRecordDot
     OverloadedStrings
